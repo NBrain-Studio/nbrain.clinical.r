@@ -1,0 +1,8 @@
+library(nbrainclinical)
+sna <- angle_vertex_deg(c(100, 100), c(170, 95), c(178, 155))
+stopifnot(sna > 75 && sna < 100)
+auc <- clinical_auroc(c(0, 0, 1, 1), c(0.1, 0.3, 0.8, 0.95))
+stopifnot(abs(auc - 1.0) < 1e-9)
+stopifnot(brier_score(c(0, 1), c(0.1, 0.9)) < 0.02)
+stopifnot(clinical_ece(c(0, 0, 1, 1), c(0.1, 0.2, 0.8, 0.9)) >= 0)
+cat("R biostatistics tests passed (SNA =", sna, "AUROC =", auc, ")\n")

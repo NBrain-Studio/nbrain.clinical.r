@@ -1,0 +1,6 @@
+^\.github$
+^CITATION\.cff$
+^codemeta\.json$
+^ro-crate-metadata\.json$
+^README\.md$
+^LICENSE\.md$

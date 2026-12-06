@@ -1,0 +1,10 @@
+Package: nbrainclinical
+Type: Package
+Title: Clinical Cephalometric Geometry and Probability Calibration Metrics
+Version: 1.0.0
+Authors@R: person("Nadeem Mohamed", "Badr El-Din", email = "nadeem@nbra.in", role = c("aut", "cre"), comment = c(ORCID = "0009-0005-5836-2631"))
+Description: Deterministic IEEE-754 double-precision orthodontic cephalometry (SNA, SNB, ANB) and exact clinical probability calibration metrics (Wilcoxon-Mann-Whitney AUROC, Brier score, Expected Calibration Error) developed by NBrain AI Research Lab (nbra.in) for MedCore CephTrace and Nabd Masr.
+License: MIT + file LICENSE
+Encoding: UTF-8
+URL: https://nbrain-studio.github.io/, https://github.com/NBrain-Studio/nbrain.clinical.r
+BugReports: https://github.com/NBrain-Studio/nbrain.clinical.r/issues
